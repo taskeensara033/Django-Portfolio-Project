@@ -1,0 +1,87 @@
+body,html{
+    background-color: rgb(255, 255, 255);
+    height: 100%;
+    margin:0;
+}
+
+
+.img{
+    padding-left: 80%;
+    padding-bottom: 20%;
+    align-items: end;
+}
+
+.intro{
+    height: 500px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.footer{  
+    background-color:rgb(174,214,241);
+    color:rgb(2, 2, 2);
+    text-align: center;
+    position:fixed;
+    bottom:0;
+    width:100vw;
+}
+
+.index{
+    padding-top: 2%;
+    height:5%;
+    display:flex;
+    justify-content: space-evenly;
+    background-color:rgb(174,214,241);
+    text-align: right;
+}
+
+.about{
+    height:70%;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+    padding-left:1.5%;
+}
+
+.edu{
+    justify-content:center;
+    align-items: center;
+    text-align:center;
+}
+
+.project{
+    padding-top:1.8%;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    text-align: center; 
+}
+
+.hobby{
+    height: 80%;
+    padding-top:5% ;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+}
+.div{
+    padding-left: 40%;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+}
+
+.details{
+    padding-left: 30%;
+    padding-top: 15%;
+    justify-content: center;
+}
+
+.ach{
+    padding-left: 40%;
+    padding-top: 10%;
+    justify-content: center;  
+}
